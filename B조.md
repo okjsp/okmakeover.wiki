@@ -1,3 +1,8 @@
+
+>“새로운 규칙은 모바일 우선이다 (We understand that the new rule is mobile first)”
+>
+> – 구글 CEO 에릭 슈미트(Eric Schmidt)
+
 ## 멤버 및 업무Role ##
 * 김재철(<a href="mailto:espozbob@gmail.com">espozbob@gmail.com</a>): 프론트 화면설계 및 개발
 * 박성백(<a href="mailto:sungback10@gmail.com">sungback10@gmail.com</a>): 서버/DB 설계 및 개발
