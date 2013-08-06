@@ -1,0 +1,12 @@
+## 멤버 ##
+* 김재철(<a href="mailto:espozbob@gmail.com">espozbob@gmail.com</a>)
+* 박성백(<a href="mailto:sungback10@gmail.com">sungback10@gmail.com</a>)
+
+## 업무분담 ##
+* 메뉴 리스트 수정 및 그룹화
+* 반응형 웹 디자인 통해서 모바일 웹 적용
+* 구인/구직 업체 템플릿화
+* 구직희망 옵션과 매칭정보
+
+## 기능맵 ##
+<img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/OKJSP(MakeOver)_B%EC%A1%B0.png">
