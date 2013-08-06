@@ -1,6 +1,6 @@
 ## 멤버 ##
-* 김재철(<a href="mailto:espozbob@gmail.com">espozbob@gmail.com</a>)
-* 박성백(<a href="mailto:sungback10@gmail.com">sungback10@gmail.com</a>)
+* 김재철(<a href="mailto:espozbob@gmail.com">espozbob@gmail.com</a>): 프론트 화면설계 및 개발
+* 박성백(<a href="mailto:sungback10@gmail.com">sungback10@gmail.com</a>): 서버/DB 설계 및 개발
 
 ## 업무분담 ##
 * 메뉴 리스트 수정 및 그룹화
