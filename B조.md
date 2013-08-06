@@ -8,5 +8,8 @@
 * 구인/구직 업체 템플릿화
 * 구직희망 옵션과 매칭정보
 
-## 기능맵 ##
+## 전체 기능맵 ##
+<img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/okjsp(makeover)_map.png">
+
+## 담당 기능맵 ##
 <img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/OKJSP(MakeOver)_B%EC%A1%B0.png">
