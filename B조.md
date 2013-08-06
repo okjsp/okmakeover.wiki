@@ -1,4 +1,3 @@
-
 >“새로운 규칙은 모바일 우선이다 (We understand that the new rule is mobile first)”
 >
 > – 구글 CEO 에릭 슈미트(Eric Schmidt)
@@ -9,9 +8,9 @@
 
 ## 업무분담 ##
 * 메뉴 리스트 수정 및 그룹화
-* 반응형 웹 디자인 통해서 모바일 웹 적용
 * 구인/구직 업체 템플릿화
 * 구직희망 옵션과 매칭정보
+* [[반응형 웹 디자인 통해서 모바일 웹 적용]]
 
 ## 전체 기능맵 ##
 <img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/okjsp(makeover)_map.png">
