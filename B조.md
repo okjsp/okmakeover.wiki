@@ -13,6 +13,7 @@
 * [[반응형 웹 디자인 통해서 모바일 웹 적용]]
  1. [[정보설계]]
  2. [[타겟별 N-Screen]]
+ 3. [[타겟벨 레이아웃]]
 
 ## 전체 기능맵 ##
 <img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/okjsp(makeover)_map.png">
