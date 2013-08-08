@@ -3,7 +3,7 @@ Welcome to the okmakeover wiki!
 
 ## 조편성 ##
 
-| 조 | 성명 | 아이디	| 휴대폰	| email	| Gmail	| groups ok	| github username	| 비고 |
+| 조 | 성명 | 아이디	| 휴대폰	| email	| Gmail	| groups ok	| github id	| 비고 |
 |:-:|:---------:| ----- | ----- | ----- | ----- |:--:| ----- | ----- |
 |-|정재우|믿음	|010-5514-0007	|jwjung@okjsp.net	|kwamuki@gmail.com	|ok|kwamuki| |	
 |-|허광남|kenu	|010-9486-2045	|kenu@okjsp.net	|kenu.heo@gmail.com	|ok|kenu||
