@@ -9,7 +9,7 @@ Welcome to the okmakeover wiki!
 |-|허광남|kenu	|010-9486-2045	|kenu@okjsp.net	|kenu.heo@gmail.com	|ok|kenu||
 |-|우광명|쌀맛	|010-2734-9488	|delbertwoo@gmail.com	|delbertwoo@gmail.com	|ok|delbertwoo||	
 |A|정태환|참서빈	|010-7311-8172	|jth8172@nate.com	|gyverj@gmail.com	|ok|jth8172||	
-|A|이영호|action1020	|010-2846-7942	|action1020@naver.com	|action1020s@gmail.com|ok|action1020|	email로는 collaborator 추가가 안 됩니다.|
+|A|이영호|action1020	|010-2846-7942	|action1020@naver.com	|action1020s@gmail.com|ok|action1020||
 |A|한지우|하품	|010-6689-8655	|maximinhan@gmail.com	|maximinhan@gmail.com	|ok|maximinhan||
 |B|김재철|brickfile	|010-5413-1869	|espozbob@gmail.com	|espozbob@gmail.com|ok|espozbob||	
 |B|박성백|메멘토	|010-8711-7982	|sungback@naver.com	|sungback10@gmail.com	|ok|sungback||
