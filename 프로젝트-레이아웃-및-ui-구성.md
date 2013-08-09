@@ -1,0 +1,37 @@
+## 디렉토리 레이아웃 ##
+기능별 모듈화에 중점
+<ul>
+ <li>src/</li>
+   <ul>
+       <li>app/</li>
+          <ul>
+            <li>jobs/</li>
+                 <ul>
+                     <li>controllers/</li>
+                     <li>directives/</li>
+                     <li>filters/</li>
+                     <li>services/</li>
+                    <li>jobs.js</li>
+                    <li>jobs.tpl.html(템플릿)</li>
+                 </ul>
+
+
+
+          </ul>
+         <ul>
+            <li>Tech Q&A/</li>
+          </ul>
+       <li>assets/</li>
+       <li>components/</li>
+       <li>index.html</li>
+    </ul>
+</ul>
+## PC ##
+* [Twitter Bootstrap](http://getbootstrap.com/)
+* [AngularUI](http://angular-ui.github.io/)
+* [AngularJS Placeholders](http://joshdmiller.github.io/angular-placeholders)
+
+## 모바일 ##
+* [angular-mobile](https://github.com/angular/angular.js/tree/master/src/ngMobile)
+* [Topcoat UI Toolkit](http://topcoat.io/)
+* [Angular 샘플 모바일 사이트](http://ajoslin.github.io/angular-mobile-nav/)
