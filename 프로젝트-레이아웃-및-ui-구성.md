@@ -13,6 +13,7 @@
                      <li>services/</li>
                     <li>jobs.js</li>
                     <li>jobs.tpl.html(템플릿)</li>
+                    <li>jobs.m.tpl.html(모바일 템플릿)</li>
                  </ul>
 
 
