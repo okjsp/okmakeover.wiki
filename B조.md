@@ -6,7 +6,7 @@
 * 김재철(<a href="mailto:espozbob@gmail.com">espozbob@gmail.com</a>): 프론트 화면설계 및 개발
 * 박성백(<a href="mailto:sungback10@gmail.com">sungback10@gmail.com</a>): 서버/DB 설계 및 개발
 
-## 업무분담 ##
+## 담당 개발파트 ##
 * 메뉴 리스트 수정 및 그룹화
 * 구인/구직 업체 템플릿화
 * 구직희망 옵션과 매칭정보
