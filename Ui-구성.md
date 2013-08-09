@@ -1,6 +1,7 @@
 ## PC ##
 * [Twitter Bootstrap](http://getbootstrap.com/)
 * [AngularUI](http://angular-ui.github.io/)
+* [AngularJS Placeholders](http://joshdmiller.github.io/angular-placeholders)
 
 ## 모바일 ##
 * [angular-mobile](https://github.com/angular/angular.js/tree/master/src/ngMobile)
