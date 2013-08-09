@@ -1,7 +1,7 @@
 Welcome to the okmakeover wiki!
 드디어 okjsp 커미터 4기의 활동이 시작되었군요~!!반갑습니다.  -참서빈
 
-## 조편성 ##
+## 개발진 조편성 ##
 
 | 조 | 성명 | 아이디	|  email	| Gmail	| groups ok	| github id	| 
 |:-:|:---------:| ----- |  ----- | ----- |:--:| ----- | ----- |
