@@ -8,6 +8,9 @@
             <li>jobs/</li>
                  <ul>
                      <li>controllers/</li>
+                          <ul>
+                             <li>MatchingController.js</li>
+                          </ul>
                      <li>directives/</li>
                      <li>filters/</li>
                      <li>services/</li>
@@ -21,6 +24,18 @@
           </ul>
          <ul>
             <li>Tech Q&A/</li>
+                   <ul>
+                     <li>controllers.js</li>
+                     <li>directives.js</li>
+                     <li>filters.js</li>
+                     <li>services/</li>
+                           <ul>
+                             <li>QnAService.js</li>
+                          </ul>
+                    <li>tech_qna.js</li>
+                    <li>tech_qna.tpl.html(템플릿)</li>
+                    <li>tech_qna.m.tpl.html(모바일 템플릿)</li>
+                 </ul>
           </ul>
        <li>assets/</li>
        <li>components/</li>
