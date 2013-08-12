@@ -23,7 +23,7 @@
 
           </ul>
          <ul>
-            <li>Tech Q&A/</li>
+            <li>tech_qna/</li>
                    <ul>
                      <li>controllers.js</li>
                      <li>directives.js</li>
