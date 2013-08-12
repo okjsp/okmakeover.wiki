@@ -1,5 +1,6 @@
 ## 디렉토리 레이아웃 ##
-기능별 모듈화에 중점
+* 기능별 모듈화에 중점
+* http://blog.artlogic.com/2013/05/02/ive-been-doing-it-wrong-part-1-of-3/ 참고
 <ul>
  <li>src/</li>
    <ul>
