@@ -38,7 +38,16 @@
                  </ul>
           </ul>
        <li>assets/</li>
+                         <ul>
+                             <li>css/</li>
+                             <li>images/</li>
+                          </ul>
        <li>components/</li>
+                         <ul>
+                             <li>require.js</li>
+                             <li>jquery.js</li>
+                             <li>angular.js</li>
+                          </ul>
        <li>index.html</li>
     </ul>
 </ul>
