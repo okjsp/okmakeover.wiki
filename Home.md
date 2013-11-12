@@ -8,8 +8,8 @@ Welcome to the okmakeover wiki!
 * MariaDB 5.5
 * Sevlet 2.5
 * Spring Framework 3.2.0
-* Spring MVC 3.2.0
-* Spring Security 3.1.4
+** Spring MVC 3.2.0
+** Spring Security 3.1.4
 * Mybatis 3.2.3
 * Sitemesh 2.4.2
 * Log4j 1.2.17
