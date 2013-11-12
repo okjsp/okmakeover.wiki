@@ -1,6 +1,20 @@
 Welcome to the okmakeover wiki!
 드디어 okjsp 커미터 4기의 활동이 시작되었군요~!!반갑습니다.  -참서빈
 
+## 개발환경 ##
+
+* JDK 7
+* Tomcat 7
+* MariaDB 5.5
+* Sevlet 2.5
+* Spring Framework 3.2.0
+* Spring MVC 3.2.0
+* Spring Security 3.1.4
+* Mybatis 3.2.3
+* Sitemesh 2.4.2
+* Log4j 1.2.17
+
+
 ## 개발진 조편성 ##
 
 | 조 | 성명 | 아이디	|  email	| Gmail	| groups ok	| github id	| 
