@@ -22,11 +22,12 @@
 ## UI/Front-end 개발 프로세스(김재철) ##
 
 * Script Loading(Order & Dependency Management): RequireJS
-* CSS Pre-Processing(스타일시트 모듈화, 수정/관리 편이성): LESS
+* CSS Pre-Processing(스타일시트 모듈화, 수정/관리 편이성): LESS/SASS
 * 아키텍처
- 1. 기본 라이브러리
- 2. 핵심 프레임워크
+ 1. 기본 라이브러리: JQuery
+ 2. 핵심 프레임워크: Angular
  3. Web/WebApp 구조정의
+
 * 모듈화
 * 단위 테스트
 * 통합 개발 및 배포 환경 셋업
