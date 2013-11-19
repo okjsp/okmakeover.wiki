@@ -20,6 +20,8 @@ Welcome to the okmakeover wiki!
 
 ## 개발환경 ##
 
+[개발환경 설정 메뉴얼](개발-환경-설정-메뉴얼)
+
 * JDK 7
 * Tomcat 7
 * MariaDB 5.5
@@ -30,6 +32,8 @@ Welcome to the okmakeover wiki!
 * Mybatis 3.2.3
 * Sitemesh 2.4.2
 * Log4j 1.2.17
+
+[개발환경 설정 메뉴얼]
 
 ## 개발일정 ##
 
