@@ -19,6 +19,21 @@
  3. [[타겟벨 레이아웃]]
  4. [[프로젝트 레이아웃 및 UI 구성]]
 
+## UI/Front-end 개발 프로세스(김재철) ##
+
+* Script Loading(Dependency Management)
+* CSS Pre-Processing
+* 아키텍처
+ 1. 기본 라이브러리
+ 2. 핵심 프레임워크
+ 3. Web/WebApp 구조정의
+* 모듈화
+* 단위 테스트
+* 통합 개발 및 배포 환경 셋업
+
+## DB/Back-end 개발 프로세스(박성백) ##
+
+
 ## 전체 기능맵 ##
 <img src="https://raw.github.com/okjsp/okmakeover/92e0cb294586b0ba5f48eb77e17f1da45135346b/docs/map/okjsp(makeover)_map.png">
 
