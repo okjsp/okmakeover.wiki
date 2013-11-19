@@ -1,7 +1,7 @@
 Welcome to the okmakeover wiki!
 드디어 okjsp 커미터 4기의 활동이 시작되었군요~!!반갑습니다.  -참서빈
 
-## MakeOver Project ##
+## 공지사항 ##
 * 개발 취지
  * 디자인변경 : 사용자 편의성 확대
  * 컨텐츠수정 : 게시판 통/폐합
