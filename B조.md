@@ -21,7 +21,7 @@
 
 ## UI/Front-end 개발 프로세스(김재철) ##
 
-* Script Loading(Dependency Management)
+* Script Loading(Order & Dependency Management): RequireJS
 * CSS Pre-Processing
 * 아키텍처
  1. 기본 라이브러리
