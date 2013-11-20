@@ -1,4 +1,4 @@
-## DB설계도(참고용) ##
+### DB설계도(참고용) ###
 ![DB설계도(참고용)](https://github.com/okjsp/okmakeover/diff_blob/27dff2f164020a0cea6cfb829112abb4fd7d5798/docs/20131119_%EA%B0%9C%EB%85%90%EC%84%A4%EA%B3%84_v001.png?raw=true)
 
 |번호|Domain|Property|컬럼명|자료형|비고|
