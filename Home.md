@@ -33,7 +33,7 @@ Welcome to the okmakeover wiki!
 * Sitemesh 2.4.2
 * Log4j 1.2.17
 
-## 개발환경(Froint-end) ##
+## 개발환경(Front-end) ##
 
 * JQuery 1.10.2 (http://jquery.com/download/)
 
