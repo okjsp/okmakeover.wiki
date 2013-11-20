@@ -37,7 +37,7 @@ Welcome to the okmakeover wiki!
 
 * Base Lib
  * [JQuery 1.10.2](http://jquery.com/download/)
- * Script Loader & Dependency Management: [RequireJS](http://requirejs.org/)
+ * Script Loader & Dependency Management: [RequireJS 2.1.9](http://requirejs.org/)
 
 ## 개발일정 ##
 
