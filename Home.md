@@ -6,7 +6,7 @@ Welcome to the okmakeover wiki!
  * 디자인변경 : 사용자 편의성 확대
  * 컨텐츠수정 : 게시판 통/폐합
  * 기능추가 : 추천,신고,개인화면,구인/구직 양식,회원인증,회원등급,관리자화면
- * 기술개발 : AngularJS를 활용한 One Page 데이타로드, 필요한 데이타만 호출하여 궁극적인 데이타 트레픽 감소
+ * 기술개발 : AngularJS를 활용한 [SPA](http://en.wikipedia.org/wiki/Single-page_application), One Page 데이타로드, 필요한 데이타만 호출하여 궁극적인 데이타 트레픽 감소
  * 자기개발 : 최근 기술 및 설계를 토론하며 궁극적으로 개인 기술개발을 할 수 있는 기회
 * **프로젝트 진행방법**
  * Github Wiki : 모든 개발 문서는 Github Wiki를 통해 통합하고 고도화 합니다.
