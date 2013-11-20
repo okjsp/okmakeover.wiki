@@ -18,7 +18,7 @@ Welcome to the okmakeover wiki!
 * **부탁**
  * Github및 AngularJS를 사용하시는데 많은 불편과 어려움이 있을 수 도 있겠지만 이또한 도움이 되는 소중한 경험이고 추후에는 여러분들의 자부심이 되실 것을 믿습니다. 운영자 입장에서 이러한 수고를 해 주신 여러분들에게 충분한 명예가 될 수 있도록 최선을 다해서 노력하겠습니다.
 
-## 개발환경 ##
+## 개발환경(Back-end/Server) ##
 
 [개발환경 설정 메뉴얼](/okjsp/okmakeover/wiki/개발-환경-설정-메뉴얼)
 
@@ -32,6 +32,10 @@ Welcome to the okmakeover wiki!
 * Mybatis 3.2.3
 * Sitemesh 2.4.2
 * Log4j 1.2.17
+
+## 개발환경(Froint-end) ##
+
+* JQuery 1.10.2 (http://jquery.com/download/)
 
 ## 개발일정 ##
 
