@@ -3,6 +3,7 @@
 * Abstract : CentOS 6.4 버전에 MariaDB 5.5 버전을 설치한다.
 * Makeover Project DB
 * Jong-Jin Lee
+* [MS Word File : MariaDB 5.5 installation on CentOS 6.4](https://github.com/okjsp/okmakeover/blob/master/docs/%5BMakeover%5D%20MariaDB%205.5%20installation%20on%20CentOS%206.4_V1.0.0_20131120.docx)
 
 #### 1. Overview
 
