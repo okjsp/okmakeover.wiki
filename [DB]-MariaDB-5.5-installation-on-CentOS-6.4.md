@@ -4,7 +4,7 @@
 * Makeover Project DB
 * Jong-Jin Lee
 
-####1. Overview
+#### 1. Overview
 
 #####1.1 Scenario
 * CentOS 6.4 환경에서 MariaDB 5.5.33버전을 설치한다.
@@ -31,7 +31,7 @@
 * CMake 설치 파일 : http://www.cmake.org/files/v2.8/cmake-2.8.4.tar.gz
 * CMake 파일 명 :	cmake-2.8.4.tar.gz
 
-####설치 방법
+#### 2.설치 방법
 #####2.1 MariaDB DownLoad
 * https://downloads.mariadb.org/mariadb/repositories/
 
