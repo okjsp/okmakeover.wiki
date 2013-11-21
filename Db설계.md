@@ -1,4 +1,9 @@
-### DB설계도(참고용) ###
+#### MariaDB 5.5 installation on CentOS 6.4 Manual ####
+* 이종진(@dbjongjin)님께서 MakeOver 프로젝트에서 MariaDB를 설치하신 내용을 문서로 정리해 주셨습니다.
+* 워드파일로 되어있는데 추후에 제가 Github Wiki에 내용으로 다시 업데이트 하겠습니다.
+* [MS Word File : MariaDB 5.5 installation on CentOS 6.4](https://github.com/okjsp/okmakeover/blob/master/docs/%5BMakeover%5D%20MariaDB%205.5%20installation%20on%20CentOS%206.4_V1.0.0_20131120.docx)
+
+#### DB설계도(참고용) ####
 ![DB설계도(참고용)](https://github.com/okjsp/okmakeover/diff_blob/27dff2f164020a0cea6cfb829112abb4fd7d5798/docs/20131119_%EA%B0%9C%EB%85%90%EC%84%A4%EA%B3%84_v001.png?raw=true)
 
 |번호|Domain|Property|컬럼명|자료형|비고|
