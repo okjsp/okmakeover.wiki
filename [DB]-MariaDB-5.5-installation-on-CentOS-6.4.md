@@ -201,7 +201,7 @@ mysql:x:605:600::/home/mariadb/:/sbin/nologin
 </code></pre>
 * 관리 편의성을 위해 alias를 설정한다.
 * `# vi .bash_profile`
-* `# . .bash_profile` 로 설정을 적용 한다.
+* `# ..bash_profile` 로 설정을 적용 한다.
 <pre><code>## 하단 내용 추가
 export MYSQL_HOME=/usr/local/mysql
 export PATH=$PATH:$MYSQL_HOME/bin:.
