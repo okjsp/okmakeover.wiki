@@ -21,8 +21,6 @@ Welcome to the okmakeover wiki!
 
 ## 개발환경(Back-end/Server) ##
 
-[개발환경 설정 메뉴얼](/okjsp/okmakeover/wiki/개발-환경-설정-메뉴얼)
-
 * JDK 7
 * Tomcat 7
 * MariaDB 5.5
@@ -42,9 +40,10 @@ Welcome to the okmakeover wiki!
 * Core Lib
  * MVC Framework: [AngularJS](http://angularjs.org/)
 
-## 개발 가이드 라인 ##
+## 개발 가이드 라인 문서 ##
 
-* [개발-소스-Directory---Package-가이드-라인](https://github.com/okjsp/okmakeover/wiki/개발-소스-Directory---Package-가이드-라인)
+* [개발환경 설정 메뉴얼](/okjsp/okmakeover/wiki/개발-환경-설정-메뉴얼)
+* [개발-소스-Directory---Package-가이드-라인](/okjsp/okmakeover/wiki/개발-소스-Directory---Package-가이드-라인)
 
 
 ## 개발일정 ##
