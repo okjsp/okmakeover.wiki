@@ -41,8 +41,8 @@ Base Package는 net.okjsp 이고 하위로 프로그램 단위로 Package를 나
           * SampleDao.xml
           * SampleExtDao.java
           * SampleExtDao.xml
-          * SampleController.java
-          * SampleExtController.java
+        * SampleController.java
+        * SampleExtController.java
 
 **그리고 화면단위에 포함되지 않는 공통적인 모듈 및 프로그램들(예 : Util, Cont) 은 common Package에 구현합니다.**
 
