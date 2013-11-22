@@ -22,9 +22,11 @@ Base Package는 net.okjsp 이고 하위로 프로그램 단위로 Package를 나
     - **okjsp**
       - **common**
         - **exception**
+          * CustomException.java
         - **model**
-        - **service**
+          * Paging.java
         - **component**
+          * StringUtil.java
       - **sample** (메뉴 단위 프로그램)
         - **model** 
           * Sample.java
