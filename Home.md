@@ -42,6 +42,11 @@ Welcome to the okmakeover wiki!
 * Core Lib
  * MVC Framework: [AngularJS](http://angularjs.org/)
 
+## 개발 가이드 라인 ##
+
+* [개발-소스-Directory---Package-가이드-라인](https://github.com/okjsp/okmakeover/wiki/개발-소스-Directory---Package-가이드-라인)
+
+
 ## 개발일정 ##
 
 * 11월14일 : 시스템셋팅 및 DB설계 완료
