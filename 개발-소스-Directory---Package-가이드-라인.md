@@ -54,7 +54,7 @@ wabapp 는 WAR Build 시 Document Root가 되는 Directory 입니다.
 
 
 - **webapp**
-  - **app** (implements js srouces)
+  - **app** (implements js sources)
   - **assets**
     - **css**
     - **images**
