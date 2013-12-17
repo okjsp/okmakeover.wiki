@@ -10,4 +10,4 @@
 
 **Github Milestone 사용**
 * 모든 Milestones에는 반드시 Due Date를 명시해 주시기 바랍니다.
-* Issues, Milestones, Wiki에 글을 올리실 때 제목은 ```맨 앞에 조이름 한칸 띄우고 제목```형식으로 작성해 주시기 바랍니다.
+* Issues, Milestones, Wiki에 글을 올리실 때 제목은 ```**맨 앞에 조이름 한칸 띄우고 제목**```형식으로 작성해 주시기 바랍니다.
