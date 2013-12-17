@@ -75,7 +75,7 @@ Welcome to the okmakeover wiki!
 
 
 ## 조별 분류 ##
-* [[B조]]
+* [[B조 소개]]
 
 
 ## 기타 ##
