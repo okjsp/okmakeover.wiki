@@ -1,5 +1,3 @@
-@okmakeover @okjsp/okmakeover
-
 ![Milestone01](https://raw.github.com/okjsp/okmakeover/master/docs/guide_github_cap_milestone03.jpg)
 
 **Github Milestone 생성하기**
