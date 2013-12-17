@@ -41,9 +41,13 @@ Welcome to the okmakeover wiki!
  * MVC Framework: [AngularJS](http://angularjs.org/)
 
 ## 개발 가이드 라인 문서 ##
-
-* [개발환경 설정 메뉴얼](/okjsp/okmakeover/wiki/개발-환경-설정-메뉴얼)
-* [개발-소스-Directory---Package-가이드-라인](/okjsp/okmakeover/wiki/개발-소스-Directory---Package-가이드-라인)
+* [[Guide DB OBJECT 설계서]]
+* [[Guide DB PASSWORD MANAGEMENT]]
+* [[Guide DB Table구성 완료]]
+* [[Guide DB USER 및 ROLE 설계서]]
+* [[Guide Github Milestone 활용방법]]
+* [[Guide 개발 소스 Directory Package]]
+* [[Guide 개발 환경 설정 메뉴얼]]
 
 
 ## 개발일정 ##
@@ -68,7 +72,6 @@ Welcome to the okmakeover wiki!
 |B|박성백|메멘토		|sungback@naver.com	|sungback10@gmail.com	|ok|sungback|
 |C|정병태|tzsche		|try9810@gmail.com	|try9810@gmail.com	|ok|tzsche|	
 |C|양충현|choong		|choong83@gmail.com	|choong83@gmail.com	|ok|choong|	
-|C|박상근|터프천사	|root0521@gmail.com	|root0521@gmail.com	|ok|root0521|
 |D|신재근|jaeger		|freepow@gmail.com	|freepow@gmail.com	|ok|freepow|	
 |D|박진규|pjk7777		|pjk7777@hanmail.net	|pjk7777@gmail.com	|ok|pjk7777|
 |D|윤재철|yjc0703		|yjc0703@gmail.com	|yjc0703@gmail.com	|ok|yjc0703|	
