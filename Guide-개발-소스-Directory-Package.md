@@ -18,7 +18,7 @@ Base Package는 net.okjsp 이고 하위로 프로그램 단위로 Package를 나
 
 아래는 하나의 메뉴 단위 프로그램에 대한 Packaging 예제 입니다.
 
-- java
+- **java**
   - **net**
     - **okjsp**
       - **common**
@@ -39,12 +39,13 @@ Base Package는 net.okjsp 이고 하위로 프로그램 단위로 Package를 나
           * SampleServiceExtImpl.java
         - **dao**
           * SampleDao.java
-          * SampleDao.xml
           * SampleExtDao.java
-          * SampleExtDao.xml
         * SampleController.java
         * SampleExtController.java
-
+- **resources**
+  - **mapper**
+    - **sample**
+       * SampleDao.xml
 
 
 ### wabapp Directory 구조
@@ -59,6 +60,7 @@ wabapp 는 WAR Build 시 Document Root가 되는 Directory 입니다.
     - **css**
     - **images**
   - **components** (JS libraries)
+  - **tmpl**
   - **WEB-INF**
     - **config** (Spring 등 각종 Config files)
     - **pages** (JSP view pages)
@@ -78,7 +80,5 @@ pages 도 역시 화면 단위로 Directory를 나누어 구현합니다.
     - **samples** (화면 단위 프로그램)
       * list.jsp
       * view.jsp
-      * edit.jsp
-      * create.jsp
-      * _form.jsp
+      * form.jsp
     * main.jsp (Index page)
