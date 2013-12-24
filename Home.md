@@ -64,7 +64,7 @@ Welcome to the okmakeover wiki!
 |:-:|:---------:| ----- |  ----- | ----- |:--:| ----- | ----- |
 |-|정재우|믿음	|jwjung@okjsp.net	|kwamuki@gmail.com	|ok|kwamuki|	
 |-|허광남|kenu	|kenu@okjsp.net	|kenu.heo@gmail.com	|ok|kenu|
-|DB|이종진|		|dbjongjin.lee@gmail.com	|dbjongjin.lee@gmail.com	|ok|dbjongjin|	
+|DB|이종진|귀여운쫑이|dbjongjin.lee@gmail.com	|dbjongjin.lee@gmail.com	|ok|dbjongjin|	
 |A|정태환|참서빈		|jth8172@nate.com	|gyverj@gmail.com	|ok|jth8172|	
 |A|이영호|action1020		|action1020@naver.com	|action1020s@gmail.com|ok|action1020|
 |A|한지우|하품		|maximinhan@gmail.com	|maximinhan@gmail.com	|ok|maximinhan|
