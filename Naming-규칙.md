@@ -141,7 +141,9 @@ Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style�
     sampleApp.provider('SampleService', function() {...});
 
     // Controller
-    sampleApp.controller('SampleCtrl', function() {...});
+    sampleApp.controller('ListCtrl', function() {...});
+    sampleApp.controller('ViewCtrl', function() {...});
+    sampleApp.controller('CreateCtrl', function() {...});
 ```
 
 
