@@ -2,9 +2,13 @@
 
 ##### Table of Contents 
 * [Java](#java)
- 1. [Package](#java-package)
- 1. [Class](#java-class)
- 1. [Method](#java-method)
+  1. [Package](#java-package)
+  1. [Class](#java-class)
+  1. [Method](#java-method)
+* [JSP](#jsp)
+* [Angular JS](#angular)
+  1. [Module (JS)](#angular-module)
+  1. [Template (HTML)](#angular-template)
 
 <a name="java"/>
 ## Java 
@@ -22,7 +26,7 @@
 
 <a name="java-class"/>
 ### Class
-대문자로 시작하는 CamelCase Style의 명사형 단어의 조합.
+대문자로 시작하는 CamelCase Style의 명사형 단어에 접미어 조합.
 ```
     Ex) MemeberController / CaseStudyService / BoardTypeDao / QnaServiceImpl
 ```
@@ -108,14 +112,50 @@ public boolean deleteAuth(int id);
 /case_study/case_study_result.jsp
 ```
 
-### Javascript
-* File 과 Folder 모두 동일하게 소문자 Under score(_) 구분의 명사 조합.
-* Folder 는 단위 프로그램 기준으로 최소단위의 단어 사용.
-* File은 File 명 만으로도 해당 프로그램을 알 수 있게 `프로그램명_액션명.jsp` 조합으로 작성.
+<a name="angular" />
+## Angular JS
+<a name="angular-module" />
+### APP (JS)
+
+#### Module Name
+Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style의 명사형 단어에 접미어 조합.
+
+* Module : *App
+* Factory : 접미어 없음 
+* Controller : 액션명+Ctrl 
+* Provider : *+Provider
+* Service : *+Service
+
+```javascript
+
+    // Module
+    var sampleApp = angular.module('SampleApp', ...);
+
+    // Factory
+    sampleApp.factory('Sample', function(){...});
+
+    // Provider
+    sampleApp.provider('SampleProvider', function() {...});
+
+    // Service
+    sampleApp.provider('SampleService', function() {...});
+
+    // Controller
+    sampleApp.controller('SampleCtrl', function() {...});
+```
+
+
+#### File Name
 * angular JS의 module 은 모듈명을 Under score(_) 로 변환. `SampleApp > sample_app.js`
 
+```
 
-### Angular Template (HTML)
+/member/member_app.js   
+/case_study/case_study_app.js
+```
+
+<a name="angular-template" />
+### Template (HTML)
 * File 과 Folder 모두 동일하게 소문자 Under score(_) 구분의 명사 조합.
 * Folder 는 단위 프로그램 기준으로 최소단위의 단어 사용.
 * IDE 의 Syntax Highlight 를 위해 확장자는 `.html` 사용.
@@ -126,5 +166,6 @@ public boolean deleteAuth(int id);
 /member/member_list.html   
 /member/member_form.html 
 /case_study/case_study_list.html
+/case_study/case_study_view.html
 /case_study/case_study_result.html
 ```
