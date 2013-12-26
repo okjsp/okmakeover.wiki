@@ -46,7 +46,8 @@ Welcome to the okmakeover wiki!
 * [[Guide DB Table구성 완료]]
 * [[Guide DB USER 및 ROLE 설계서]]
 * [[Guide Github Milestone 활용방법]]
-* [[Guide 개발 소스 Directory Package]]
+* [[Guide 개발 Directory & Package 규칙]]
+* [[Guide 개발 Naming 규칙]]
 * [[Guide 개발 환경 설정 메뉴얼]]
 
 
