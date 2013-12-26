@@ -120,11 +120,11 @@ public boolean deleteAuth(int id);
 #### Module Name
 Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style의 명사형 단어에 접미어 조합.
 
-* Module : *App
-* Factory : 접미어 없음 
-* Controller : 액션명+Ctrl 
-* Provider : *+Provider
-* Service : *+Service
+* **Module** : *App
+* **Factory** : 접미어 없음 
+* **Controller** : 액션명+Ctrl 
+* **Provider** : *+Provider
+* **Service** : *+Service
 
 ```javascript
 
