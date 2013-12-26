@@ -9,6 +9,7 @@
 * [Angular JS](#angular)
   1. [Module (JS)](#angular-module)
   1. [Template (HTML)](#angular-template)
+* 변수 (공통) (#variable)
 
 <a name="java"/>
 ## Java 
@@ -171,3 +172,8 @@ Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style�
 /case_study/case_study_view.html
 /case_study/case_study_result.html
 ```
+
+<a name="variable" />
+## 변수 (공통)
+지역변수는 소문자로 시작하는 cameCase Style의 명사의 조합. `count / memberAuth / caseStudy / isValid / checkYn`
+전역변수는 대분지 Under score(_) 구분의 명사의 조합. `SITE_CODE / SYSTEM_ID / REAL_FILE_PATH`
