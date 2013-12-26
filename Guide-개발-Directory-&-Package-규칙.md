@@ -1,4 +1,4 @@
-## 기본 Directory 구조
+### 기본 Directory 구조
 
 현재 커밋된 소스는 일반적인 Maven Web Project 구조입니다.
 개발 소스는 src/main 밑에 존재를 하구요.
