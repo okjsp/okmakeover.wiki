@@ -22,7 +22,7 @@
 
 <a name="java-class"/>
 ### Class
-대문자로 시작하는 CamelCase Style의 명사형 단어의 조합
+대문자로 시작하는 CamelCase Style의 명사형 단어의 조합.
 ```
     Ex) MemeberController / CaseStudyService / BoardTypeDao / QnaServiceImpl
 ```
@@ -51,7 +51,7 @@ net.okjsp.casestudy.dao.CaseStudyDao
 
 <a name="java-method"/>
 ### Method
-소문자로 시작하는 cameCase Style의 동사+명사의 조합
+소문자로 시작하는 cameCase Style의 동사+명사의 조합.
 ```
     Ex) getMemberInfo / createMember / insertMember / updateCaseStudyStatus
 ```
@@ -96,3 +96,35 @@ public boolean deleteAuth(int id);
 
 <a name="jsp" />
 ## JSP
+* File 과 Folder 모두 동일하게 소문자 Under score(_) 구분의 명사 조합.
+* Folder 는 단위 프로그램 기준으로 최소단위의 단어 사용.
+* File은 File 명 만으로도 해당 프로그램을 알 수 있게 `프로그램명_액션명.jsp` 조합으로 작성.
+ 
+```
+
+/member/member_list.jsp   
+/member/member_form.jsp 
+/case_study/case_study_list.jsp
+/case_study/case_study_result.jsp
+```
+
+### Javascript
+* File 과 Folder 모두 동일하게 소문자 Under score(_) 구분의 명사 조합.
+* Folder 는 단위 프로그램 기준으로 최소단위의 단어 사용.
+* File은 File 명 만으로도 해당 프로그램을 알 수 있게 `프로그램명_액션명.jsp` 조합으로 작성.
+* angular JS의 module 은 모듈명을 Under score(_) 로 변환. `SampleApp > sample_app.js`
+
+
+### Angular Template (HTML)
+* File 과 Folder 모두 동일하게 소문자 Under score(_) 구분의 명사 조합.
+* Folder 는 단위 프로그램 기준으로 최소단위의 단어 사용.
+* IDE 의 Syntax Highlight 를 위해 확장자는 `.html` 사용.
+* File은 File 명 만으로도 해당 프로그램을 알 수 있게 `프로그램명_액션명.html` 조합으로 작성.
+
+```
+
+/member/member_list.html   
+/member/member_form.html 
+/case_study/case_study_list.html
+/case_study/case_study_result.html
+```
