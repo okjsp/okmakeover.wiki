@@ -1,0 +1,98 @@
+[Draft]
+
+##### Table of Contents 
+* [Java](#java)
+ 1. [Package](#java-package)
+ 1. [Class](#java-class)
+ 1. [Method](#java-method)
+
+<a name="java"/>
+## Java 
+  > Service의 Class 와 Method의 Naming은 **Transaction에 영향**을 주기 때문에 **Naming Rule을 엄수**해야 합니다.
+  >
+  > [/WEB-INF/confgi/spring/spring-mybatis.xml](https://github.com/okjsp/okmakeover/blob/master/src/main/webapp/WEB-INF/config/spring/spring-mybatis.xml) 의 _transactionManager_ 부분 참조.
+
+<a name="java-package"/>
+### Package
+
+   소문자로만 이루어진 최소 단위의 명사형 단어 (부득이 단어 조합이 될 경우에도 소문자만을 이용하여 단어 조합)
+```
+   Ex) member / casestudy / boardtype
+```
+
+<a name="java-class"/>
+### Class
+대문자로 시작하는 CamelCase Style의 명사형 단어의 조합
+```
+    Ex) MemeberController / CaseStudyService / BoardTypeDao / QnaServiceImpl
+```
+
+#### 각 Layer 별 접미어
+  * **Model** : 접미어 없음
+  * **Controller** : _*Controller_
+  * **Service Interface** : _*Service_
+  * **Service Implement** : _*ServiceImpl_
+  * **Dao Interface** : _*Dao_
+```java
+//Example Member
+net.okjsp.member.MemberController
+net.okjsp.member.model.Member
+net.okjsp.member.service.MemberService
+net.okjsp.member.service.MemberServiceImpl
+net.okjsp.member.dao.MemberDao
+
+//Example CaseStudy
+net.okjsp.casestudy.CaseStudyController
+net.okjsp.casestudy.model.CaseStudy
+net.okjsp.casestudy.service.CaseStudyService
+net.okjsp.casestudy.service.CaseStudyServiceImpl
+net.okjsp.casestudy.dao.CaseStudyDao
+```
+
+<a name="java-method"/>
+### Method
+소문자로 시작하는 cameCase Style의 동사+명사의 조합
+```
+    Ex) getMemberInfo / createMember / insertMember / updateCaseStudyStatus
+```
+
+#### 기능별 접두어 정의
+  * **Service**
+    * **Create** : _create*_ 또는 _add*_
+    * **Retrieve** : _get*_ 또는 _check*_
+    * **Update** : _modify*_ 또는 _change*_
+    * **Destroy** : _destroy*_ 또는 _remove*_
+```java
+//Example MemberService
+
+public List<Member> getList();
+public Member getOne(int id):
+public boolean checkDuplicate(String loginId);
+public boolean create();
+public boolean modify(int id);
+public boolean destroy(int id);
+public boolean addAuth(int id);
+public boolean removeAuth(int id);
+```
+
+* **Dao**
+  * **Insert** : _insert*_
+  * **Select** : _select*_
+  * **Update** : _update*_
+  * **Delete** : _delete*_
+```java
+//Example MemberDao
+
+public List<Member> selectList();
+public Member selectOne(int id):
+public int selectCount(String loginId);
+public boolean insert();
+public boolean update(int id);
+public boolean updateStatus(int id);
+public boolean delete(int id);
+public boolean insertAuth(int id);
+public boolean deleteAuth(int id);
+```
+
+<a name="jsp" />
+## JSP
