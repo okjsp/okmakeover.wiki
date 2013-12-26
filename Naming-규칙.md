@@ -122,9 +122,9 @@ Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style�
 
 * **Module** : *App
 * **Factory** : 접미어 없음 
-* **Controller** : 액션명+Ctrl 
-* **Provider** : *+Provider
-* **Service** : *+Service
+* **Controller** : *+액션명+Ctrl 
+* **Provider** : *Provider
+* **Service** : *Service
 
 ```javascript
 
@@ -141,9 +141,9 @@ Module 및 하위 프로그램 명은 대문자로 시작하는 CamelCase Style�
     sampleApp.provider('SampleService', function() {...});
 
     // Controller
-    sampleApp.controller('ListCtrl', function() {...});
-    sampleApp.controller('ViewCtrl', function() {...});
-    sampleApp.controller('CreateCtrl', function() {...});
+    sampleApp.controller('SampleListCtrl', function() {...});
+    sampleApp.controller('SampleViewCtrl', function() {...});
+    sampleApp.controller('SampleCreateCtrl', function() {...});
 ```
 
 
