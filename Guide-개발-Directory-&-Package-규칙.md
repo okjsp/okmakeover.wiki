@@ -80,5 +80,7 @@ pages 도 역시 화면 단위로 Directory를 나누어 구현합니다.
     - **samples** (화면 단위 프로그램)
       * list.jsp
       * view.jsp
-      * form.jsp
+      * create.jsp
+      * modify.jsp
+      * _form.jsp
     * main.jsp (Index page)
