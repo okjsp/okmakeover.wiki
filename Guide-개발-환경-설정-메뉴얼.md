@@ -21,8 +21,8 @@
  - $TOMCAT_HOME/conf/context.xml 에 Resource 추가
  ```xml
 <Resource name="jdbc/okjspWebDB" auth="Container" type="javax.sql.DataSource"
-               maxActive="100" maxIdle="30" maxWait="10000"
-               username="username" password="<b>userpassword</b>" driverClassName="org.mariadb.jdbc.Driver"
+               maxActive="10" maxIdle="1" maxWait="10000"
+               username="username" password="userpassword" driverClassName="org.mariadb.jdbc.Driver"
                url="jdbc:mariadb://0.0.0.0:3306/dbname"/>
  ```
 
