@@ -36,3 +36,11 @@
  1. SCM URL에 비어있으면 창 우측 하단에 **Find more SCM connectors in the m2e Marketplace** 링크 클릭
  1. git 주소(_git://github.com/okjsp/okmakeover.git_) 입력하고 import 
  1. pom.xml 선택 완료
+
+###케플러나 케플러가 적용된 STS 쓰시는 분들 혹시 이클립스 프로젝트 다운 받을때 에러나지 않나요?
+git 관련 플러그인 버전이 잘 안맞아서 나는 에러로 보이는데 그에 관련한 해결방법이 있어서 링크 남깁니다.
+
+결과적으로 플러그인 버전을 최신버전으로 업데이트 하면 되는거긴 합니다.
+
+http://www.machineversus.me/2012/08/if-youve-upgraded-to-eclipse-juno.html
+http://stackoverflow.com/questions/11707971/cant-install-maven-scm-handler-for-egit-for-juno
