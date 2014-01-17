@@ -71,6 +71,10 @@ JSP 에서 권한에 따른 View Handling 을 위해서는 Spring Security 에�
         <li><a href="/user/logout">로그아웃</a></li>
     </sec:authorize>
 
+    <!-- 여러 권한 체크 -->
+    <sec:authorize ifAnyGranted="ROLE_USER, ROLE_ADMIN">
+        <li><a href="/user/edit">정보수정</a></li>
+    </sec:authorize>
 </ul>
 ```
 
