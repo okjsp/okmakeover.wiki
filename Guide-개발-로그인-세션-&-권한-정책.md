@@ -29,7 +29,9 @@ ROLE_USER, ROLE_USER_VERIFIED
    public class SampleController extends BasicLayoutController {
        ...
    }
+```
 
+Method 에서 체크할 경우.
 ```java
   // 로그인 여부 체크
   @Secured("ROLE_USER")
