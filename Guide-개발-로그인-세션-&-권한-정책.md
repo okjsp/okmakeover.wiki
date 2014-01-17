@@ -80,10 +80,10 @@ JSP 에서 권한에 따른 View Handling 을 위해서는 Spring Security 에�
 
 ### 로그인 세션 객체
 
-Spring Security를 이용하면 Authentication Bean 이 생성된다.
+Spring Security를 이용하면 `Authentication` Bean 이 생성된다.
 이를 Controller 에서 주입 받거나, JSP 에서 JSTL Tag 를 이용하여 접근 할 수 있다.
 
-로그인 한 사용자의 정보는 `net.okjsp.user.model.User`의 instance 객체로 저장되며, Authentication에 principal property 로 저장 된다.
+로그인 한 사용자의 정보는 `net.okjsp.user.model.User`의 instance 객체로 저장되며, `Authentication`에 principal property 로 저장 된다.
 
 #### Controller를 통한 Authentication 객체 접근
 
@@ -107,7 +107,7 @@ Spring Security를 이용하면 Authentication Bean 이 생성된다.
 #### JSTL Tag 를 통한 Authentication 객체 접근
 
 
-위해서는 Spring Security 에서 제공하는 TagLib 을 이용하면 `authentication` Tag 를 통하여 Authentication Bean 에 접근 가능하다.
+위해서는 Spring Security 에서 제공하는 TagLib 을 이용하면 `authentication` Tag 를 통하여 `Authentication` Bean 에 접근 가능하다.
 
 ```jsp
 <%@ taglib prefix="sec" uri="http://www.springframework.org/security/tags" %>
