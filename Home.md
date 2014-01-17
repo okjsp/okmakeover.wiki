@@ -49,6 +49,7 @@ Welcome to the okmakeover wiki!
 * [[Guide 개발 Directory & Package 규칙]]
 * [[Guide 개발 Naming 규칙]]
 * [[Guide 개발 환경 설정 메뉴얼]]
+* [[Guide 개발 로그인 세션 & 권한 정책]]
 
 
 ## 개발일정 ##
