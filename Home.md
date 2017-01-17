@@ -72,7 +72,7 @@ Welcome to the okmakeover wiki!
 |A|한지우|하품		|maximinhan@gmail.com	|maximinhan@gmail.com	|ok|maximinhan|
 |B|김재철|brickfile		|espozbob@gmail.com	|espozbob@gmail.com|ok|espozbob|	
 |B|박성백|메멘토		|sungback@naver.com	|sungback10@gmail.com	|ok|sungback|
-|C|정병태|tzsche		|try9810@gmail.com	|try9810@gmail.com	|ok|langerhanstest|	
+|C|정병태|tzsche		|try9810@gmail.com	|try9810@gmail.com	|ok|langerhans|	
 |C|양충현|choong		|choong83@gmail.com	|choong83@gmail.com	|ok|choong|	
 |D|신재근|jaeger		|freepow@gmail.com	|freepow@gmail.com	|ok|freepow|	
 |D|박진규|pjk7777		|pjk7777@hanmail.net	|pjk7777@gmail.com	|ok|pjk7777|
